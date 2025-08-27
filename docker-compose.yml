@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  nano-banana:
+    build: .
+    ports:
+      - "80:8080"  # 호스트 80 → 컨테이너 8080 포트 매핑
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+      - DOCKER_ENV=true
+    volumes:
+      - ./logs:/app/logs  # 로그 디렉토리 마운트
+    restart: unless-stopped
+    container_name: nano-banana-app

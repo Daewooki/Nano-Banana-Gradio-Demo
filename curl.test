@@ -1,0 +1,15 @@
+curl "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image-preview:generateContent" \
+  -H 'Content-Type: application/json' \
+  -H 'X-goog-api-key: APIKEY' \
+  -X POST \
+  -d '{
+    "contents": [
+      {
+        "parts": [
+          {
+            "text": "사자가 호랑이를 잡아먹는 사진을 그려줘."
+          }
+        ]
+      }
+    ]
+  }'
